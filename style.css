@@ -1,0 +1,80 @@
+/* Pop music inspired colors and styles */
+:root {
+    --neon-pink: #FF69B4;
+    --electric-blue: #00FFFF;
+    --bright-purple: #9B30FF;
+    --pop-yellow: #FFFF00;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(45deg, var(--neon-pink), var(--electric-blue));
+    margin: 0;
+    padding: 20px;
+    color: white;
+    line-height: 1.6;
+}
+
+header {
+    text-align: center;
+    padding: 2rem;
+    background-color: rgba(0, 0, 0, 0.5);
+    border-radius: 15px;
+    margin-bottom: 2rem;
+}
+
+h1 {
+    font-size: 3.5rem;
+    text-transform: uppercase;
+    text-shadow: 2px 2px var(--bright-purple);
+    animation: glow 2s ease-in-out infinite alternate;
+}
+
+main {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+section {
+    background-color: rgba(255, 255, 255, 0.1);
+    padding: 2rem;
+    margin-bottom: 2rem;
+    border-radius: 15px;
+    border: 2px solid var(--pop-yellow);
+    transition: transform 0.3s ease;
+}
+
+section:hover {
+    transform: scale(1.02);
+}
+
+h2 {
+    color: var(--pop-yellow);
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+p {
+    font-size: 1.1rem;
+}
+
+footer {
+    text-align: center;
+    padding: 1rem;
+    background-color: rgba(0, 0, 0, 0.5);
+    border-radius: 15px;
+    margin-top: 2rem;
+}
+
+@keyframes glow {
+    from {
+        text-shadow: 0 0 10px var(--bright-purple),
+                     0 0 20px var(--electric-blue),
+                     0 0 30px var(--neon-pink);
+    }
+    to {
+        text-shadow: 0 0 20px var(--bright-purple),
+                     0 0 30px var(--electric-blue),
+                     0 0 40px var(--neon-pink);
+    }
+}
